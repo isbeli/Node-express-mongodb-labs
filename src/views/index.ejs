@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('partials/head') %>
+<body>
+  <%- include('./partials/navbar.ejs') %>
+<div class="content">
+
+    <% if (users.length > 0) { %>
+
+        <% users.forEach(user => { %>
+
+            <h2><%= user.firstName %> <%= user.lastName %></h2>
+
+            <p><%= user.email %></p>
+
+        <% }); %>
+
+    <% } else { %>
+
+        <p>Não há usuários para exibir.</p>
+
+    <% } %>
+
+</div>
+
+</body>
+</html>

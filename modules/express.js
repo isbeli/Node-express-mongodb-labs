@@ -45,24 +45,6 @@ app.get("/users/:id", async (req, res) => {
 })
 
 
-app.get("/users", (req, res) => {
-  const users = [
-    {
-      name: "Dereck",
-      age: 30,
-      email: "dereck@gmail.com",
-      password: "1234567",
-    },
-    {
-      name: "Isbeli",
-      age: 25,
-      email: "isbeli@gmail.com",
-      password: "1234567890",
-    },
-  ];
-
-  res.status(200).json(users);
-});
 
 app.post("/users", async (req, res) => {
   console.log(req.body);
